@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAWUT AUTO — Автомобили в Туркменистане</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #172033;
+    }
+
+    header {
+      background: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      margin: 0;
+      color: #153b70;
+    }
+
+    .hero {
+      background: #153b70;
+      color: white;
+      padding: 55px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+    }
+
+    .hero p {
+      color: #dce8f8;
+    }
+
+    .catalog {
+      padding: 25px 16px;
+    }
+
+    .catalog h2 {
+      margin-bottom: 20px;
+    }
+
+    .car {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .car img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .car-info {
+      padding: 16px;
+    }
+
+    .price {
+      color: #153b70;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    button {
+      background: #153b70;
+      color: white;
+      border: none;
+      padding: 13px 20px;
+      border-radius: 8px;
+      width: 100%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #172033;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>DAWUT AUTO</h2>
+    <span>Туркменистан</span>
+  </header>
+
+  <section class="hero">
+    <h1>Найди свой автомобиль</h1>
+    <p>Подержанные автомобили в Туркменистане</p>
+  </section>
+
+  <section class="catalog">
+    <h2>Популярные автомобили</h2>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=900" alt="Toyota Camry">
+      <div class="car-info">
+        <h3>Toyota Camry</h3>
+        <p>2020 год · Автомат · Бензин</p>
+        <p class="price">Цена по запросу</p>
+        <button onclick="alert('Свяжитесь с продавцом для уточнения цены')">
+          Связаться с продавцом
+        </button>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=900" alt="Chevrolet Camaro">
+      <div class="car-info">
+        <h3>Chevrolet Camaro</h3>
+        <p>2019 год · Автомат · Бензин</p>
+        <p class="price">Цена по запросу</p>
+        <button onclick="alert('Свяжитесь с продавцом для уточнения цены')">
+          Связаться с продавцом
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>DAWUT AUTO</p>
+    <p>Автомобильная площадка Туркменистана</p>
+  </footer>
+
+</body>
+</html>
